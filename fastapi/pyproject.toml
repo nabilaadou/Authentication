@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-auth"
+version = "0.1.0"
+description = "xoxo"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+    "itsdangerous>=2.2.0",
+    "pyjwt[crypto]>=2.15.1",
+]

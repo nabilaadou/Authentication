@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: #17211d;
+  background: #f3f6f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 18% 18%, rgb(216 237 222 / 70%), transparent 34%),
+    radial-gradient(ellipse at 82% 86%, rgb(224 232 246 / 75%), transparent 32%),
+    #f7f8f5;
+}
+
+.login-card {
+  width: min(100%, 440px);
+  padding: 48px;
+  border: 1px solid rgb(222 229 222 / 85%);
+  border-radius: 24px;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 24px 70px rgb(34 51 39 / 9%);
+  text-align: center;
+}
+
+.brand-mark {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 30px;
+  border-radius: 15px;
+  background: #204e3a;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+  place-items: center;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #668170;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(25px, 6vw, 31px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+
+.description {
+  margin: 14px 0 30px;
+  color: #68746d;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.google-button {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #d9dfda;
+  border-radius: 12px;
+  background: #fff;
+  color: #26332b;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+.google-button:hover {
+  transform: translateY(-1px);
+  border-color: #b7c5ba;
+  box-shadow: 0 7px 18px rgb(35 57 42 / 9%);
+}
+
+.google-button:focus-visible {
+  outline: 3px solid rgb(66 133 244 / 40%);
+  outline-offset: 3px;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-note {
+  margin: 27px 0 0;
+  color: #8a938d;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 38px 26px;
+  }
+}
